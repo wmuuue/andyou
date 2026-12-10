@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhereNow（到哪了）隐私政策 / Privacy Policy</title>
+  <style>
+    :root { --bg: #0b1120; --card: #131c31; --text: #e2e8f0; --muted: #94a3b8; --accent: #00d4aa; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 64px; }
+    .card { background: var(--card); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 28px 24px; box-shadow: 0 12px 32px rgba(0,0,0,0.35); }
+    h1 { margin-top: 0; font-size: 24px; color: #fff; }
+    h2 { font-size: 17px; color: var(--accent); margin-top: 24px; }
+    p, li { color: var(--text); font-size: 14.5px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>WhereNow（到哪了）隐私政策</h1>
+      <div class="meta">生效日期：2026 年 12 月 ｜ 联系邮箱：support@wherenow.app（请在部署前替换为您的真实联系邮箱）</div>
+
+      <p>欢迎使用 <strong>WhereNow（到哪了）</strong>。我们高度重视您的个人隐私与数据安全。本隐私政策清晰说明我们在您使用 App 时收集哪些信息、如何使用与保护这些信息，以及您享有的隐私控制权。</p>
+
+      <h2>1. 我们收集的信息及用途</h2>
+      <ul>
+        <li><strong>精确位置与后台位置（ACCESS_FINE_LOCATION / ACCESS_BACKGROUND_LOCATION）</strong>：仅在您主动点击「开始记录」「实时分享」「按此轨迹行驶」「团队同步」或「SOS 紧急求助」时采集，用于在息屏或后台状态下持续绘制轨迹、通知订阅者或发送求助位置。您未开启上述功能时，我们不会在后台静默追踪您的位置。</li>
+        <li><strong>账号信息</strong>：您注册登录时提供的邮箱地址（服务端采用 AES-256 加密存储与 SHA-256 哈希索引）及昵称、头像，仅用于身份鉴权与多端数据同步。</li>
+        <li><strong>媒体与文件（相机 / 麦克风 / 照片选择器）</strong>：仅在您主动为标记/轨迹添加照片、录制语音备注或使用「团队实时对讲机（PTT）」时调用。</li>
+        <li><strong>通知权限（POST_NOTIFICATIONS）</strong>：用于展示前台定位保活通知，以及接收订阅轨迹发车、好友分享、团队消息与 SOS 提醒。</li>
+      </ul>
+
+      <h2>2. 本地优先与数据加密保护</h2>
+      <ul>
+        <li><strong>全链路加密传输</strong>：所有网络通信强制使用 HTTPS / WSS 加密协议，并叠加防重放签名校验。</li>
+        <li><strong>本地加密存储</strong>：离线轨迹与敏感本地数据使用 SQLCipher 加密存储于设备私有目录。</li>
+        <li><strong>暂停分享真·分段隐私隔离</strong>：您在实时分享期间点击「暂停分享」时，服务端停止接收并隔离该时段坐标，绝不向查看方暴露暂停期间的轨迹。</li>
+      </ul>
+
+      <h2>3. 我们绝不做的事</h2>
+      <ul>
+        <li>绝不向任何第三方广告商、数据经纪商出售或共享您的个人位置与行为数据。</li>
+        <li>绝不内置第三方广告追踪 SDK。</li>
+      </ul>
+
+      <h2>4. 您的权利：导出数据与永久注销账号</h2>
+      <p>您随时可以在 App 内行使以下完整权利：</p>
+      <ul>
+        <li><strong>一键导出全部个人数据</strong>：进入 <code>设置 → 隐私与个人数据 → 一键导出全部个人数据</code>，导出 JSON 格式备份文件。</li>
+        <li><strong>永久注销账号</strong>：进入 <code>设置 → 隐私与个人数据 → 永久注销账号</code>，确认后系统将永久删除您的账号及全部云端轨迹、标记、订阅与搭子记录。详情亦可参见 <a href="/delete-account.html">账号与数据删除指引</a>。</li>
+      </ul>
+
+      <h2>5. 联系我们</h2>
+      <p>如对本隐私政策有任何疑问、建议或隐私申诉，请发送邮件至：<strong>support@wherenow.app</strong>，我们将在 7 个工作日内回复处理。</p>
+    </div>
+  </div>
+</body>
+</html>
+
